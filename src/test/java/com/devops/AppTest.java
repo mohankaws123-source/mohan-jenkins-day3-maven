@@ -11,7 +11,7 @@ public class AppTest {
     // Test Case 1: Addition
     @Test
     public void testAddition() {
-        assertEquals(30, app.add(10, 20));
+        assertEquals(31, app.add(10, 20));
     }
 
     // Test Case 2: Subtraction
